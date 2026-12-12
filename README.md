@@ -276,7 +276,7 @@ Piston runs unknown code, so keep it on its own machine, away from your keys. Ne
 
 ## Author
 
-**Vishal Sarvade** - Student Developer, Dr D Y Patil institute of technology, Pimpri
+**Vishal Sarvade** - Web & AI Developer, Dr D Y Patil institute of technology, Pimpri
 
 GitHub: https://github.com/its-vishal0887
 LinkedIn: www.linkedin.com/in/vishal-sarvade-47764031b
