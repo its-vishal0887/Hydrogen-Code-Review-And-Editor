@@ -20,7 +20,7 @@ const LANGUAGES = {
   cpp: '// C++\n#include <iostream>\nint main() {\n  std::cout << "Hello, world!";\n  return 0;\n}\n',
 };
 
-const API_URL = "http://localhost:3000";
+const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3000";
 
 const PISTON_LANG = {
   javascript: "javascript",
