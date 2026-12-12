@@ -1,0 +1,15 @@
+﻿node_modules/
+.env
+.env.*
+!.env.example
+src/.env
+dist/
+build/
+code-runner/piston-data/
+.firebase/
+*-firebase-adminsdk-*.json
+service-account*.json
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
